@@ -70,7 +70,7 @@ classDiagram
     }
     EnrollmentRepository o-- Enrollment : aggregates
 
-    %% Services (Business Logic Layer)
+    Services (Business Logic Layer)
     class StudentService {
         -StudentRepository studentRepository
     }
@@ -90,7 +90,7 @@ classDiagram
     EnrollmentService --> StudentRepository : injects
     EnrollmentService --> CourseRepository : injects
 
-    %% UI / Main Entry
+    UI / Main Entry
     class Main {
         -StudentService studentService
         -CourseService courseService
